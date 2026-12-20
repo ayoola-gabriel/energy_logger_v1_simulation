@@ -1,0 +1,6 @@
+{
+  "name": "ESP32 Energy Meter Simulator",
+  "description": "Minimalist PWA simulating an ESP32 IoT energy meter with a 16x2 LCD display and Supabase telemetry-ingest uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
